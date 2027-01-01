@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Cormorant Garamond", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-arabic: "Amiri", "Traditional Arabic", "Scheherazade New", serif;
+
+    --color-canvas: #FAF9F4;
+    --color-surface: #FFFFFF;
+    --color-surface-muted: #F2F0E6;
+    --color-ink: #202820;
+    --color-ink-muted: #566159;
+    --color-emerald-deep: #064E3B;
+    --color-emerald-mid: #0B6B50;
+    --color-gold: #D4AF37;
+    --color-gold-ink: #8C6D11;
+    --color-hairline: #E3DFD2;
+  }
+
+  .dark {
+    --color-canvas: #101B17;
+    --color-surface: #15241F;
+    --color-surface-muted: #1B2E27;
+    --color-ink: #F1F0EA;
+    --color-ink-muted: #A4B5AC;
+    --color-emerald-deep: #0B6B50;
+    --color-emerald-mid: #108463;
+    --color-gold: #D4AF37;
+    --color-gold-ink: #E2C35D;
+    --color-hairline: #233830;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-arabic {
+    font-family: var(--font-arabic);
+    line-height: 2.05;
+  }
+}
+
+/* Subtle Islamic geometric eight-point star tile pattern */
+.islamic-pattern-subtle {
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23064E3B' stroke-opacity='0.055' stroke-width='0.9'%3E%3Cpath d='M32 6 L38 26 L58 32 L38 38 L32 58 L26 38 L6 32 L26 26 Z'/%3E%3Crect x='22' y='22' width='20' height='20' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 64px 64px;
+}
+
+.dark .islamic-pattern-subtle {
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-opacity='0.07' stroke-width='0.9'%3E%3Cpath d='M32 6 L38 26 L58 32 L38 38 L32 58 L26 38 L6 32 L26 26 Z'/%3E%3Crect x='22' y='22' width='20' height='20' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 64px 64px;
+}
+
+.islamic-pattern-hero {
+  background-image: url("data:image/svg+xml,%3Csvg width='84' height='84' viewBox='0 0 84 84' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-opacity='0.14' stroke-width='1'%3E%3Cpath d='M42 8 L50 34 L76 42 L50 50 L42 76 L34 50 L8 42 L34 34 Z'/%3E%3Ccircle cx='42' cy='42' r='11'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 84px 84px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "NOOR – Your Islamic Companion",
+  "description": "Find Peace. Remember Allah. Live with Faith. A modern, multilingual, offline-ready Islamic web application with Quran, prayer times, Qibla compass, Adhkar, Tasbih, Islamic learning, and worship tracker.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="108" fill="#064E3B"/>
+  <rect x="44" y="44" width="424" height="424" rx="80" fill="none" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="6"/>
+  <g transform="translate(256 256)">
+    <!-- Eight-point Rub el Hizb inspired star -->
+    <rect x="-92" y="-92" width="184" height="184" rx="10" fill="none" stroke="#D4AF37" stroke-width="14"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="10" fill="none" stroke="#D4AF37" stroke-width="14" transform="rotate(45)"/>
+    <!-- Subtle inner crescent -->
+    <circle cx="0" cy="0" r="56" fill="#064E3B"/>
+    <path d="M18 -46 A48 48 0 1 0 18 46 A38 38 0 1 1 18 -46 Z" fill="#FAF9F4"/>
+    <circle cx="24" cy="-10" r="7" fill="#D4AF37"/>
+  </g>
+</svg>
